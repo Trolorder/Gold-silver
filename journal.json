@@ -1,5 +1,17 @@
 [
   {
+    "ts": "2026-12-08T18:01:46.578Z",
+    "type": "auth",
+    "detail": "__enc__xgA6hBxpjZMbUm+pgSp4x/wO9wXQIwOa1KogLsFZgJfZtEvldwNGqZdnr+IGoKpJpbgBI5Rn4vR0cQ==",
+    "metal": null
+  },
+  {
+    "ts": "2026-12-08T18:01:41.728Z",
+    "type": "visit",
+    "detail": "__enc__TE11nyzEgUzWyG/Hc7YnMhou9AgGCKumEgh7n3IGWkyrjrGfBhYAAzmzNAwLDi7VTOAS48OrpcfZ",
+    "metal": null
+  },
+  {
     "ts": "2026-12-05T19:14:57.683Z",
     "type": "auth",
     "detail": "__enc__hraIBe6SW09VWmgK4SK8lh8/pa/NGea+Ba46ACMXZdJCjdyq9i+fEhwuo9/9zUKLsicgQIgN2IjPh7M=",
@@ -2985,18 +2997,6 @@
     "ts": "2026-06-20T09:21:54.416Z",
     "type": "visit",
     "detail": "__enc__l/ZwhAie3ypFByPpiBt48rcogn2jS3PQguhiVF3HvXOgd+9X/VXuKln+Qlejqb11QAWUPs8C8Ktb",
-    "metal": null
-  },
-  {
-    "ts": "2026-06-20T09:17:50.272Z",
-    "type": "report",
-    "detail": "__enc__LG6mUIFEB139Ht7ld4zuAVZ+43kDVXejdOGv2GmVsMU05C2ikpGvgQvljWNUOdZmZYyP",
-    "metal": null
-  },
-  {
-    "ts": "2026-06-20T09:17:50.272Z",
-    "type": "report",
-    "detail": "__enc__sgyEB5HpCeJzuijE0ioZ2s3Zni3ZHh1NeET9wc07ros8AVcfQTXA0S1JQYra8DXsfD96",
     "metal": null
   }
 ]
