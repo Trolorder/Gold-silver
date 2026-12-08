@@ -1,5 +1,6 @@
 // Service Worker — Patrimoine Métaux Précieux
-const CACHE = 'patrimoine-v2'; // ← version bumpée : vide l'ancien cache (icône cassée incluse)
+const CACHE = 'patrimoine-v3'; // ← version bumpée : vide l'ancien cache (images/index.html mis en cache par erreur)
+const IMG_CACHE = 'patrimoine-img-v1'; // photos des possessions (cache persistant, jamais purgé à chaque version)
 const ASSETS = [
   './',
   './index.html',
@@ -22,7 +23,7 @@ self.addEventListener('install', e => {
 self.addEventListener('activate', e => {
   e.waitUntil(
     caches.keys().then(keys =>
-      Promise.all(keys.filter(k => k !== CACHE).map(k => caches.delete(k)))
+      Promise.all(keys.filter(k => k !== CACHE && k !== IMG_CACHE).map(k => caches.delete(k)))
     )
   );
   self.clients.claim();
@@ -48,6 +49,23 @@ self.addEventListener('fetch', e => {
     return;
   }
 
+  // Photos : cache-first (les noms de fichiers sont uniques), puis réseau.
+  // Jamais de repli sur index.html pour une image (ça donnait une image cassée).
+  if (e.request.destination === 'image' && url.pathname.includes('/images/')) {
+    e.respondWith(
+      caches.open(IMG_CACHE).then(cache =>
+        cache.match(e.request).then(cached => {
+          if (cached) return cached;
+          return fetch(e.request).then(response => {
+            if (response && response.status === 200) cache.put(e.request, response.clone());
+            return response;
+          });
+        })
+      )
+    );
+    return;
+  }
+
   // Cache-first pour tout le reste (index.html, fonts, Chart.js...)
   e.respondWith(
     caches.match(e.request).then(cached => {
@@ -60,7 +78,7 @@ self.addEventListener('fetch', e => {
           }
           return response;
         })
-        .catch(() => caches.match('./index.html')); // Fallback hors-ligne
+        .catch(() => e.request.mode === 'navigate' ? caches.match('./index.html') : Response.error()); // Repli hors-ligne : seulement pour les pages
     })
   );
 });
