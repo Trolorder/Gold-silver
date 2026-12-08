@@ -1421,6 +1421,26 @@ const SITE_CONFIG = {
 
 const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2);
 
+// ── Images : servies depuis GitHub Pages (même origine, CDN, cache SW) ──
+// au lieu de raw.githubusercontent.com (limité en débit → échecs sur mobile).
+// Si l'image n'est pas encore publiée sur Pages (upload récent), on retombe sur l'URL raw.
+function imgSrc(u){
+  if(!u||/^data:/.test(u))return u;
+  const m=String(u).match(/^https:\/\/raw\.githubusercontent\.com\/[^/]+\/[^/]+\/[^/]+\/(images\/[^?#]+)/);
+  if(!m)return u;
+  try{return new URL(m[1],location.href).href;}catch(e){return u;}
+}
+// Retourne true si un nouvel essai (URL raw) est lancé, sinon false → afficher le placeholder
+function imgRetry(el){
+  const raw=el.getAttribute('data-raw');
+  if(raw&&!el.getAttribute('data-tried')){
+    el.setAttribute('data-tried','1');
+    el.src=raw+(raw.includes('?')?'&':'?')+'r='+Date.now();
+    return true;
+  }
+  return false;
+}
+
 function isPrivate(){ return S.isVisitor && cfg.mode==='private'; }
 
 // ── Carte de déverrouillage stylée — UNE SEULE implémentation pour tout le site ──
@@ -2432,7 +2452,7 @@ function renderCards(){
       const dupBtn=S.isAdmin?`<button class="dup-btn" onclick="duplicateItem('${item.id}')" title="Dupliquer">⧉</button>`:'';
       const editBtn=S.isAdmin?`<button class="edit-btn" onclick="openEdit('${item.id}')" title="Modifier">✎</button>`:'';
       const delBtn=S.isAdmin?`<button class="del-btn" onclick="openDelete('${item.id}')" title="Supprimer">✕</button>`:'';
-      const thumb=item.imgPile?`<div class="list-thumb"><img src="${item.imgPile}" onerror="this.style.display='none'"></div>`:`<div class="list-thumb">${item.type==='lingot'?'▬':'◎'}</div>`;
+      const thumb=item.imgPile?`<div class="list-thumb"><img src="${imgSrc(item.imgPile)}" data-raw="${item.imgPile}" loading="lazy" decoding="async" onerror="imgRetry(this)||(this.style.display='none')"></div>`:`<div class="list-thumb">${item.type==='lingot'?'▬':'◎'}</div>`;
       const listPdfBtn=S.isAdmin?`<button class="dup-btn" onclick="exportItemPDF('${item.id}')" title="Exporter fiche PDF" style="font-size:.65rem">PDF</button>`:'';
       const listMeta=blur
         ? `${item.type==='lingot'?'Lingot':'Pièce'}${item.date?' · '+fmtDate(item.date):''}`
@@ -2454,8 +2474,8 @@ function renderCards(){
     const tg=getTotal(item),vl=getVal(item);
     const pnl=(item.buy!=null&&!isEncrypted(item.buy))?vl-item.buy:null;
     const pnlHtml=!blur&&pnl!=null&&!isEncrypted(item.buy)?`<div class="card-pnl" style="color:${pnl>=0?'#22c55e':'#ef4444'}">${pnl>=0?'▲':'▼'} ${fmtVal(Math.abs(pnl))}</div>`:'';
-    const ms=item.imgPile?`<div class="cis" onclick="openLightbox('${item.imgPile}','${item.name.replace(/'/g,'')}','⬤ Pile / Avers')"><img src="${item.imgPile}" onerror="this.parentNode.innerHTML='<div class=cph>⬤</div>'"><span class="ilbl">Pile</span></div>`:`<div class="cis"><div class="cph">${item.type==='lingot'?'▬':'◎'}</div><span class="ilbl">Pile</span></div>`;
-    const mf=item.imgFace?`<div class="cis" onclick="openLightbox('${item.imgFace}','${item.name.replace(/'/g,'')}','◎ Face / Revers')"><img src="${item.imgFace}" onerror="this.parentNode.innerHTML='<div class=cph>◎</div>'"><span class="ilbl">Face</span></div>`:`<div class="cis"><div class="cph">${item.type==='lingot'?'▬':'◎'}</div><span class="ilbl">Face</span></div>`;
+    const ms=item.imgPile?`<div class="cis" onclick="openLightbox('${item.imgPile}','${item.name.replace(/'/g,'')}','⬤ Pile / Avers')"><img src="${imgSrc(item.imgPile)}" data-raw="${item.imgPile}" loading="lazy" decoding="async" onerror="imgRetry(this)||(this.parentNode.innerHTML='<div class=cph>⬤</div>')"><span class="ilbl">Pile</span></div>`:`<div class="cis"><div class="cph">${item.type==='lingot'?'▬':'◎'}</div><span class="ilbl">Pile</span></div>`;
+    const mf=item.imgFace?`<div class="cis" onclick="openLightbox('${item.imgFace}','${item.name.replace(/'/g,'')}','◎ Face / Revers')"><img src="${imgSrc(item.imgFace)}" data-raw="${item.imgFace}" loading="lazy" decoding="async" onerror="imgRetry(this)||(this.parentNode.innerHTML='<div class=cph>◎</div>')"><span class="ilbl">Face</span></div>`:`<div class="cis"><div class="cph">${item.type==='lingot'?'▬':'◎'}</div><span class="ilbl">Face</span></div>`;
     const delBtn=S.isAdmin?`
       <div style="display:flex;gap:.3rem">
         <button class="dup-btn"  onclick="duplicateItem('${item.id}')" title="Dupliquer">⧉</button>
@@ -4044,7 +4064,9 @@ function savePrice(){
 
 // LIGHTBOX
 function openLightbox(src,caption,side){
-  $('lightbox-img').src=src;
+  const li=$('lightbox-img');
+  li.onerror=()=>{li.onerror=null;li.src=src;};
+  li.src=imgSrc(src);
   const cap=$('lightbox-caption'); if(cap) cap.textContent=caption||'';
   const sid=$('lightbox-side'); if(sid) sid.textContent=side||'';
   $('lightbox').classList.add('open');
