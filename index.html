@@ -714,8 +714,9 @@ body.priv .stat-sensitive{filter:blur(8px);pointer-events:none;user-select:none}
       <h1 class="page-title">Patrimoine en <em id="metal-name">Or</em></h1>
       <p class="page-sub" id="page-sub">Chargement…</p>
       <div class="search-wrap">
-        <input class="search-input" id="search-input" type="search"
+        <input class="search-input" id="search-input" type="search" name="pm-recherche"
           placeholder="🔍 Rechercher par nom, fondeur, pays, référence…"
+          readonly onfocus="this.removeAttribute('readonly')"
           oninput="onSearch(this.value)" autocomplete="off" autocorrect="off" spellcheck="false">
         <button class="search-clear" id="search-clear" onclick="clearSearch()">✕</button>
       </div>
@@ -884,7 +885,7 @@ body.priv .stat-sensitive{filter:blur(8px);pointer-events:none;user-select:none}
     <div class="form-group"><label class="form-label">Dépôt</label><input type="text" class="form-input" id="cfg-repo" placeholder="patrimoine" autocomplete="off"></div>
   </div>
   <div class="form-row">
-    <div class="form-group"><label class="form-label">Branche</label><input type="text" class="form-input" id="cfg-branch" value="main"></div>
+    <div class="form-group"><label class="form-label">Branche</label><input type="text" class="form-input" id="cfg-branch" name="pm-branche" value="main" autocomplete="off"></div>
     <div class="form-group"><label class="form-label">Token GitHub (PAT)</label><input type="password" class="form-input" id="cfg-token" placeholder="ghp_…" autocomplete="off"></div>
   </div>
   <div class="form-row">
@@ -913,6 +914,9 @@ body.priv .stat-sensitive{filter:blur(8px);pointer-events:none;user-select:none}
   <div class="modal-title">🔑 Accès administration</div>
   <div class="modal-sub">Entrez votre mot de passe maître — fonctionne depuis n'importe quel appareil.</div>
   <div class="err-msg" id="auth-err" style="display:none"></div>
+  <!-- Champ identifiant invisible : donne à Chrome un endroit où mettre l'identifiant enregistré (sinon il le met dans la recherche) -->
+  <input type="text" name="username" autocomplete="username" tabindex="-1" aria-hidden="true"
+    style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
   <div class="form-group">
     <label class="form-label">Mot de passe maître</label>
     <input type="password" class="form-input" id="tok-input"
