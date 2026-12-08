@@ -1,8 +1,26 @@
 [
   {
+    "ts": "2026-12-08T18:19:53.770Z",
+    "type": "auth",
+    "detail": "__enc__PaRPwIy4k9obR965/5jluLjXU1NvRppbggel2xZQuHm0kCaGCSjxZVJ9favaa5/YovjpbVZ7aKkyRw==",
+    "metal": null
+  },
+  {
+    "ts": "2026-12-08T18:19:49.949Z",
+    "type": "visit",
+    "detail": "__enc__9MgZVt0CTpwWVDix33lXrtGODfQIFNmxce3cG6m/Aat3os2rQwhDeyhbTZgspH/24o0PV+XabtyH",
+    "metal": null
+  },
+  {
     "ts": "2026-12-08T18:17:57.541Z",
     "type": "auth",
     "detail": "__enc__cqqZuy1SFzHXRPvN1JDI8WU5vErAKRvaQ9wOYNvIIw6Bx373n55Ts8UALGiloFxRIgVIelhyTFvKZg==",
+    "metal": null
+  },
+  {
+    "ts": "2026-12-08T18:17:57.541Z",
+    "type": "auth",
+    "detail": "__enc__EmVHWxazsuMe2PZz8Q1H9JkYWWeQpSkouuuEiKyt9e7c69+jwhIvr/TK3b3c80ba6S0VuMdVHlpjgQ==",
     "metal": null
   },
   {
@@ -12,15 +30,33 @@
     "metal": null
   },
   {
+    "ts": "2026-12-08T18:17:53.929Z",
+    "type": "visit",
+    "detail": "__enc__1hRO300ayzKU4Rzy43DO42y3Hls6QVygAqseREDdv8pqIGqNCz7MgbKxOCY8kOxJe+vPP3Pk1RLO",
+    "metal": null
+  },
+  {
     "ts": "2026-12-08T18:16:08.250Z",
     "type": "auth",
     "detail": "__enc__wCd10jd05Wk0aVBFKXm66UwWe+OTd2coAJ+9Gjq5Bl91I9iKsVvikKn5kvGhnYeNDc78Wtsq6KhaTg==",
     "metal": null
   },
   {
+    "ts": "2026-12-08T18:16:08.250Z",
+    "type": "auth",
+    "detail": "__enc__GqhTnu/KEjWgIbmgjHjWgl6SBBQhX6bp/Jyp+duUhLjdWHNuBWDkcdEqDMm0emPjDNOafR0kZj2Xtw==",
+    "metal": null
+  },
+  {
     "ts": "2026-12-08T18:16:03.851Z",
     "type": "visit",
     "detail": "__enc__eRqEvUKrRQrWjL7qSwZGchZRkXCdzTVzYwQ+aIgXbflLkXD/aZ97Y+kLDgvj3RhdSRT8kHNF/hTO",
+    "metal": null
+  },
+  {
+    "ts": "2026-12-08T18:16:03.851Z",
+    "type": "visit",
+    "detail": "__enc__cx+f8+jHaGZ79zNMidM4Xqzhd+8Kn+v5Ek52XYy3kbHQnFqNcsVnUy38WpoQzX8piY6f60hz3cNJ",
     "metal": null
   },
   {
@@ -36,6 +72,12 @@
     "metal": null
   },
   {
+    "ts": "2026-12-08T18:16:00.952Z",
+    "type": "auth",
+    "detail": "__enc__GdrzKAKXRMR0ASw0mGfzK56niQXhA2bktjhOrJypXBeob4Cd1f5aCvS2nKw27FuhY5XwJFsGSYsFsA==",
+    "metal": null
+  },
+  {
     "ts": "2026-12-08T18:15:57.487Z",
     "type": "visit",
     "detail": "__enc__/O43cxZk0dKkq/O+rtpIZgQpkKhmU+ea8Te2Q6SSItS+P9uGhdOEsHYu5GKI78gnvNXkvzPukGZv",
@@ -45,6 +87,12 @@
     "ts": "2026-12-08T18:15:57.487Z",
     "type": "visit",
     "detail": "__enc__AzL+DD6JRlwjfN00qxfEdtuKKuhHXkJGuEWswb4UhQKsNyyUZMDpJxV2yLOQLbqsa5FDnBl+dCYe",
+    "metal": null
+  },
+  {
+    "ts": "2026-12-08T18:15:57.487Z",
+    "type": "visit",
+    "detail": "__enc__U5G551vkyV+XEsF29W1ZOF86tZ1anUyniAQsIdLRlZeaYrXOYRpk9eKSr2bZ+pcGqfVbkdrmlI2y",
     "metal": null
   },
   {
@@ -60,6 +108,12 @@
     "metal": null
   },
   {
+    "ts": "2026-12-08T18:15:54.245Z",
+    "type": "visit",
+    "detail": "__enc__DnOaaOnEdkzE6skmxamrufYku5ETVtgs8Qax4sWV73qhIJfBCryIuWDKRu6kpkx2Ij1cSa+3KAcy",
+    "metal": null
+  },
+  {
     "ts": "2026-12-08T18:15:50.559Z",
     "type": "visit",
     "detail": "__enc__72EoxhwDNqzVJh3FLp3UVFHYTF6M6dSpAkBPLTC3eBsrQtuZPjTjRdvhaVDv47xk5Sx5KbJdrSKk",
@@ -69,6 +123,12 @@
     "ts": "2026-12-08T18:15:50.559Z",
     "type": "visit",
     "detail": "__enc__Nf9yGN2ptUzLKbOVGvHRjP3kM7J4vLq9E42eSnQc0i7jjUsYdRr52wBwSu1eDccpCr998mggzeoi",
+    "metal": null
+  },
+  {
+    "ts": "2026-12-08T18:15:50.559Z",
+    "type": "visit",
+    "detail": "__enc__+L01lEDaNg3BqzkvQJHbhB7JJwUt/zs0qJhCl9Dp2VMOdQzkDOo71I08Qk7owhEeziIinaIyuX8G",
     "metal": null
   },
   {
@@ -96,6 +156,12 @@
     "metal": null
   },
   {
+    "ts": "2026-12-05T19:16:19.318Z",
+    "type": "visit",
+    "detail": "__enc__IZNijrx++LMsXFp5EXKxsIVVZnOx5yETfkfPJruR8/28Q7ph1SpZ/vCET8o9GwnO/L1f85wRbadQmA==",
+    "metal": null
+  },
+  {
     "ts": "2026-12-05T19:15:44.940Z",
     "type": "visit",
     "detail": "__enc__ogPR8+DWMuz47w5lNH5UY8QM/9LwpIqX603fnSY/Wva/AbIGqyYIZ0aLqb8t7l3qr7ZWVqMCJ8VsEQ==",
@@ -105,6 +171,12 @@
     "ts": "2026-12-05T19:15:44.940Z",
     "type": "visit",
     "detail": "__enc__hwQWlcpCMrtALGrwtxAxg7Q0Kfufh2uqLhUi4NmB9cioOW1UddzgWSpTu51FYYtPjIAtXDdlgoGXyw==",
+    "metal": null
+  },
+  {
+    "ts": "2026-12-05T19:15:44.940Z",
+    "type": "visit",
+    "detail": "__enc__yIKLSzjtXXYCPMVaXegRfAlvECOhomNEtF0aazXUmnVMdBbhnSHXTFqX95SGL47lMbgyFZyZbOBujg==",
     "metal": null
   },
   {
@@ -120,6 +192,12 @@
     "metal": null
   },
   {
+    "ts": "2026-12-05T19:15:09.436Z",
+    "type": "auth",
+    "detail": "__enc__5q0fYQnJDlO2JNtA2fL647WmemNDNj7hQKUrPvFHHrIQyg1QwCFKKodFicupZPQWGpjeJ5fp5jZJgPw=",
+    "metal": null
+  },
+  {
     "ts": "2026-12-05T19:15:06.423Z",
     "type": "visit",
     "detail": "__enc__BBdLTKlpodGIzDYGYSnWQJqI7P3hv3FGbEeayOzc8dS5tXnchwWyTSE2LuenO6xEvla6uPEipUVXuA==",
@@ -129,6 +207,12 @@
     "ts": "2026-12-05T19:15:06.423Z",
     "type": "visit",
     "detail": "__enc__BWofmwTnhbcjQ3fMDBUkVfzZhELkPY4JKxnyZxJc/JHEjNzpzBLE7K/LbP5VU6t8b7OdDnRqsjp4FA==",
+    "metal": null
+  },
+  {
+    "ts": "2026-12-05T19:15:06.423Z",
+    "type": "visit",
+    "detail": "__enc__W0BfClDONAMgqTam6J/crOp5lyYL6l5PCTJVNWKHE+fn8KKnNBcVd0NC/gwnk6bNEc2YJh0BLxmHyw==",
     "metal": null
   },
   {
@@ -150,6 +234,12 @@
     "metal": null
   },
   {
+    "ts": "2026-12-05T19:14:57.683Z",
+    "type": "auth",
+    "detail": "__enc__Eb3QuLJxlOIax+C0jpbQkwOu8/gyG8rFwJ+ST7HhFXGaACKkbdYD85Huu9ex9h069JhrtMpYe27VRr8=",
+    "metal": null
+  },
+  {
     "ts": "2026-12-05T19:14:54.946Z",
     "type": "visit",
     "detail": "__enc__fVG9clTbqXIUtPovUaR7Qq/XYJeXi2+L2lHvPw2/lKvqFRoI8RYvInSWa9E+bbcCVsIQ8VHxokiAeg==",
@@ -165,6 +255,12 @@
     "ts": "2026-12-05T19:14:54.946Z",
     "type": "visit",
     "detail": "__enc__wJoYunvyNCOeTek1a9HnlpHXoUJLnUDI+Awz1KyCZjj8g8+n7L2GQHhqg3jGt244NI0Z6hjlMxuZcA==",
+    "metal": null
+  },
+  {
+    "ts": "2026-12-05T19:14:54.946Z",
+    "type": "visit",
+    "detail": "__enc__obXc8+Djknqywa7G9mVveC1d9h+yoajci6tX0XRzwsuvpHuck6RfneI8sFHF4x+43hMITgqHE19cgA==",
     "metal": null
   },
   {
@@ -186,6 +282,12 @@
     "metal": null
   },
   {
+    "ts": "2026-12-05T19:14:53.811Z",
+    "type": "visit",
+    "detail": "__enc__p5pJhhb5SUw5n7TeChTwkXobIqM1IM5OBPZ4ps9yxY+/3sSvNmjQw1zKiZdoxN2hbSSnlcEFreyMkw==",
+    "metal": null
+  },
+  {
     "ts": "2026-12-05T19:14:52.659Z",
     "type": "auth",
     "detail": "__enc__Q/TlaAestSUy5okqjWfFpIdygxEWSLfC8cwJDyshKgJQn/Zm3U+S6IxHY3tN6bCAqSgwjICI9Vlok1U=",
@@ -201,6 +303,12 @@
     "ts": "2026-12-05T19:14:52.659Z",
     "type": "auth",
     "detail": "__enc__fJ0YUqNey88pv22GFF/GT/9UpZGCoKPTU3rgxMPs0a6XL0YV+gFc5CFRdzHeVVpjGJeZLr8SRV9j/3U=",
+    "metal": null
+  },
+  {
+    "ts": "2026-12-05T19:14:52.659Z",
+    "type": "auth",
+    "detail": "__enc__c2EneqLk6DDfpdCAcQZdthMazODrH7+daWVLDyC3R6O3RzM3EM/UmRnUoX9lonNFPHdLQy4z1FV3zLE=",
     "metal": null
   },
   {
@@ -222,6 +330,12 @@
     "metal": null
   },
   {
+    "ts": "2026-12-05T19:14:46.569Z",
+    "type": "visit",
+    "detail": "__enc__FqBfZW/Dkhm/ZGI0XKyh27cH6BfogFxIRPNFKempcU2YoWJrqyawsjkiGBGVKzWiJyL0hTu4oMGSiw==",
+    "metal": null
+  },
+  {
     "ts": "2026-12-05T19:14:39.750Z",
     "type": "auth",
     "detail": "__enc__Pm+53MY1B47m2XRcfEab3Kslvq0BQ2b8HU0dTgyJ5zHT1H1QW3H/c5jAHlL81ZMi8YqR/begSh4Ip9U=",
@@ -237,6 +351,12 @@
     "ts": "2026-12-05T19:14:39.750Z",
     "type": "auth",
     "detail": "__enc__Hc5gEvQYcNW/ctypu0jXZrooO1lM8QRnpPl8Iif97Nhk7KhWD2QWb0zMfjUq/ItJntWcuQJ/qtxDF9o=",
+    "metal": null
+  },
+  {
+    "ts": "2026-12-05T19:14:39.750Z",
+    "type": "auth",
+    "detail": "__enc__X1g+f8Ev67WTQ6OFR3DSp2/9IiZMPEzQlt47aZT9zfWIjCql6rHAHXtXsLfqmoshs+XL5uN+zx3Rmn8=",
     "metal": null
   },
   {
@@ -258,6 +378,12 @@
     "metal": null
   },
   {
+    "ts": "2026-12-05T19:14:21.490Z",
+    "type": "auth",
+    "detail": "__enc__YzpH49r10jdZ/5Co6uclkWXPp66Uj8EZv5LIAV24BtKzqfsJ7ZRAc8jcsTd9z9KA1Hetv/BDm69IPMc=",
+    "metal": null
+  },
+  {
     "ts": "2026-12-05T19:14:16.532Z",
     "type": "visit",
     "detail": "__enc__OugYVwqvgvFaXzsETVWbkHVfMvrOMnN8WO3xY+ETHUANEopTPZ6pFfDNnNeHK/Ci//OkxYua7eNG+Q==",
@@ -273,6 +399,12 @@
     "ts": "2026-12-05T19:14:16.532Z",
     "type": "visit",
     "detail": "__enc__7q+svm3t2Bca64d1Z4iT3OjxkXEPTuq6K7w5qaYJDda4rM90zULoyiRf+qUgm4ZAC5h9EpxTWp5Khg==",
+    "metal": null
+  },
+  {
+    "ts": "2026-12-05T19:14:16.532Z",
+    "type": "visit",
+    "detail": "__enc__FzBsY7W9+CHQwKVi3mgixWnTk+/rAHxKcQe0ZsDOTmkhHEvWCG57KTtn86DukU5WFMOkWZRvTMLQBQ==",
     "metal": null
   },
   {
@@ -294,6 +426,12 @@
     "metal": null
   },
   {
+    "ts": "2026-12-05T19:14:11.840Z",
+    "type": "auth",
+    "detail": "__enc__fDygjEEaUwMNThH8bjOixdmYbzSF6m13ndho7o8zMlyobJbI7OaPOsawZ8bmL0SdQlaX5J7own0pCv0=",
+    "metal": null
+  },
+  {
     "ts": "2026-12-05T19:14:08.318Z",
     "type": "visit",
     "detail": "__enc__mN7gcTvyc1lXKYLz1GN5aP+PsgWcck796UWISdqOKJtdYmXIqIo+ZDY9YN10jiuy3rLzVZIdqOk3aw==",
@@ -309,6 +447,12 @@
     "ts": "2026-12-05T19:14:08.318Z",
     "type": "visit",
     "detail": "__enc__rWpopDiik+K6nNP4gm5V5sg2KOYNgaqramTR4xy5D76u7l4iEpuyw4Xg2TxHQJ8o/HiEFInjhGe19g==",
+    "metal": null
+  },
+  {
+    "ts": "2026-12-05T19:14:08.318Z",
+    "type": "visit",
+    "detail": "__enc__qAqzni1VGuMDGFqVtNZcEuAhga3WAOp9igSfdCNb8ECbnSXE1doiTsqNbD496S7bgXqF6dGn0RWpEw==",
     "metal": null
   },
   {
@@ -330,6 +474,12 @@
     "metal": null
   },
   {
+    "ts": "2026-12-05T19:14:03.247Z",
+    "type": "auth",
+    "detail": "__enc__tfelCfmDAAoXlT6onhLDRyyj2z2JWJuaWJw33BECHYUDzF+OZjLy3FyzqCrx9S5k3swnWRfw/L3TNIY=",
+    "metal": null
+  },
+  {
     "ts": "2026-12-05T19:13:55.732Z",
     "type": "visit",
     "detail": "__enc__wEZzwp3zdVEOGRzDSNiB2uMk8WeRthHQ4yycM6q4swmXKs9Vmz8xOHWDNEEitLKHe3LNpVlsO5B2Xw==",
@@ -345,6 +495,12 @@
     "ts": "2026-12-05T19:13:55.732Z",
     "type": "visit",
     "detail": "__enc__Z9SOnw+1wdQwD/kTgW/TX6ZDDHO3Fqspw7FkVZ/Qs+xPDXTtFe250H3yyzMxW5hnvSA4OEUxLleZPQ==",
+    "metal": null
+  },
+  {
+    "ts": "2026-12-05T19:13:55.732Z",
+    "type": "visit",
+    "detail": "__enc__DOzy8VU/9eNmRX7pEHNNeXUHFlSS2XzSw9CgDAhFxx4EfSXrFkJsrYtXuTuhnrTzPtDbB3qguYo9wQ==",
     "metal": null
   },
   {
@@ -372,6 +528,12 @@
     "metal": null
   },
   {
+    "ts": "2026-12-05T19:13:53.459Z",
+    "type": "auth",
+    "detail": "__enc__5dCZsv01KAGJmiOxv3PJDyWL52U0Dy4PQGb6xShDyk4m0Lkq54hA4YLsCvuz6xCXuKONm6h0LeskW9k=",
+    "metal": null
+  },
+  {
     "ts": "2026-12-05T19:13:40.321Z",
     "type": "visit",
     "detail": "__enc__mA2LBx5EX/gYMfFmLOz9gWTMWhhm+1t15WVBlKkrrs7Hld+yKUho/82kLNSgb45CmdAljciIBAWdiA==",
@@ -396,6 +558,12 @@
     "metal": null
   },
   {
+    "ts": "2026-12-05T19:13:40.321Z",
+    "type": "visit",
+    "detail": "__enc__J4HCRlYnI6WhJ+mqDLgxrWKidMfXclX11zTxIY0ADyaLURq2rjMQrAl08OfT3y/dvsq6rs1+3xR50w==",
+    "metal": null
+  },
+  {
     "ts": "2026-12-05T11:09:21.654Z",
     "type": "visit",
     "detail": "__enc__QaOD+vRpxM98ejdrCbxLBbkVvjTb1K+OY9ASGqRIG9YbcJCUCJp0Yz36pj/xujI9w3MeRcg1NVbw",
@@ -417,6 +585,12 @@
     "ts": "2026-12-05T11:09:21.654Z",
     "type": "visit",
     "detail": "__enc__d9uEC4k2pwddF6/FbeuxyTQlKws3Fr6VGvMLYvM7199drnqJxXf8ERj7DbwurknW/VvOmC5sA+kb",
+    "metal": null
+  },
+  {
+    "ts": "2026-12-05T11:09:21.654Z",
+    "type": "visit",
+    "detail": "__enc__QLFJKLR2Xiy5N3gPJOhBhUKkYlbyr0FWYQaSFxCQW48btZI07dJ380dOUuLHlMAY4uxPejgoS5xF",
     "metal": null
   },
   {
@@ -504,6 +678,12 @@
     "metal": null
   },
   {
+    "ts": "2026-10-20T13:56:25.137Z",
+    "type": "auth",
+    "detail": "__enc__8a6Hbot1LWrDi4vvWcRFyL+NQVVDzoY+5WVJlkiO4gjZUAPRvMo2URKgW5XUVssdHJQoj9f+mBUHWxU=",
+    "metal": null
+  },
+  {
     "ts": "2026-10-20T13:56:19.977Z",
     "type": "visit",
     "detail": "__enc__mvAignvqmMxch1C5noFTiag6p75BmE5715GG/qwdqmZWlvDKrM/pNUgG1DDA+pBdGApwHrnGQklbjA==",
@@ -531,6 +711,12 @@
     "ts": "2026-10-20T13:56:19.977Z",
     "type": "visit",
     "detail": "__enc__FHp9ak7bOJLh5HHLryuQ8DbjOyjxvbXEFrgyWBO8lRsaqWOcAKmC4DPvYjTDGmbR8Oc+E3CjS3z+5g==",
+    "metal": null
+  },
+  {
+    "ts": "2026-10-20T13:56:19.977Z",
+    "type": "visit",
+    "detail": "__enc__TQ9MjKJChZen9Ovzh8K8WNm5NLY3Zs3oWVOAtkFF6abwdYbepr97QiqUgYuOb6Fb6m9Olp8FKxI1bw==",
     "metal": null
   },
   {
@@ -564,6 +750,12 @@
     "metal": null
   },
   {
+    "ts": "2026-10-20T13:56:18.222Z",
+    "type": "auth",
+    "detail": "__enc__jcNLqvXd1np8zCzG4jF7ZqBLhog0zb/rNvtwthGNPI7eJ0qLQl2yr68TYC/ep7wEh8FDSsQok1KmGrY=",
+    "metal": null
+  },
+  {
     "ts": "2026-10-20T13:56:14.888Z",
     "type": "visit",
     "detail": "__enc__RPE6CXZrxHmaOkvJaWbhNJRLY/e4O6MeGYJsX6dYu/DcWEsm/Pb7uBFocpsZrIZLAeYYZmU6n4qWpg==",
@@ -591,6 +783,12 @@
     "ts": "2026-10-20T13:56:14.888Z",
     "type": "visit",
     "detail": "__enc__oIYT+YSeiySK3UqwyJvhPRSehvdmgYQ5FT6UJy4D5J5VKpTAmudkb6m7CMda0MwecQPYzI0DqPmK+w==",
+    "metal": null
+  },
+  {
+    "ts": "2026-10-20T13:56:14.888Z",
+    "type": "visit",
+    "detail": "__enc__cboHOp1e07qSyTj2Y+tw6eEQihxdDVymsF+hMCoxj8IMxz2S02JQOhDanQWjTlclhkTNOp/Qryh/rA==",
     "metal": null
   },
   {
@@ -624,6 +822,12 @@
     "metal": null
   },
   {
+    "ts": "2026-10-20T13:56:13.327Z",
+    "type": "visit",
+    "detail": "__enc__QHpbGX9w39ZTgdns0QKpQPFfmwqIa5WH0SwfAZI56f8cm8w89BWeyVZH80lQeWtJy21F6JaRh2AHEg==",
+    "metal": null
+  },
+  {
     "ts": "2026-10-20T13:56:09.998Z",
     "type": "auth",
     "detail": "__enc__HsLT0N0TrqVq2ynAXh5/Gn1Ikw0ymSSzQrn40iJq6S3HC0iaCMd2/ixGxKB5UfVKHVm2wXY7dJj3P2Q=",
@@ -651,6 +855,12 @@
     "ts": "2026-10-20T13:56:09.998Z",
     "type": "auth",
     "detail": "__enc__urqaAq6j9NayuyF1RTRFIK/NLBvmGu9T/8BnlqaZB5rsBwBEO06e/PiAz/kIOGyUbD1/OeEzVjEP3SE=",
+    "metal": null
+  },
+  {
+    "ts": "2026-10-20T13:56:09.998Z",
+    "type": "auth",
+    "detail": "__enc__vNCuu0fViM//GvuPLlDWuX4yw/fF+mOyZ5GfZE1d546pnGG+Fu4n/LVFL9PaP8bjAnaihO581MXWhvw=",
     "metal": null
   },
   {
@@ -684,6 +894,12 @@
     "metal": null
   },
   {
+    "ts": "2026-10-20T13:56:05.397Z",
+    "type": "visit",
+    "detail": "__enc__4kJEP8npqR+57GKfNmntX4IKI8jtD+AbpRf9r6sH4dTurg22GdEW+LOzhExUaro90wq4YPy7agxL0w==",
+    "metal": null
+  },
+  {
     "ts": "2026-10-20T13:56:03.150Z",
     "type": "visit",
     "detail": "__enc__zdj/LMrM9Jt4qnipKbJHHza8Q6GYzGLLvig8LSXpXJjGXiunp+XOABoBv/J/g4T+VeECaCKWuIQgdA==",
@@ -711,6 +927,12 @@
     "ts": "2026-10-20T13:56:03.150Z",
     "type": "visit",
     "detail": "__enc__5XuMw3+k8yEUJWbkV94OwbvblebDWtkMZgnICsWHTGlMwk9Ceik1IXKbdLUfrZYCisLRiXBkJPprJw==",
+    "metal": null
+  },
+  {
+    "ts": "2026-10-20T13:56:03.150Z",
+    "type": "visit",
+    "detail": "__enc__hjBFY0A17rn1Xy1XRee+XY3DwpI96jan+fS6KWyaz3yrmKr6kIqgvAhmnI1EsPKS/FonTvfFCktpAQ==",
     "metal": null
   },
   {
@@ -744,6 +966,12 @@
     "metal": null
   },
   {
+    "ts": "2026-10-20T13:55:41.056Z",
+    "type": "auth",
+    "detail": "__enc__rIcSJlBNPw0hc+jVkLpqLFkggbus14bIhQxMwDm4e1GQaaYd2yXHuDQPs+84WzqGvIq4Vff1PvOwi6Q=",
+    "metal": null
+  },
+  {
     "ts": "2026-10-20T13:55:37.700Z",
     "type": "visit",
     "detail": "__enc__rQgZCbBWP9GKDRudYC0xJRgttw9C0L92L/YvQsGk4NN/QIQvGRwuXH8cICVSONOObXwlydqixYRbOw==",
@@ -771,6 +999,12 @@
     "ts": "2026-10-20T13:55:37.700Z",
     "type": "visit",
     "detail": "__enc__W99/oNXljEnEACGEwIXylAaMPJ401MJMdjnFGVWgmi6i/YkX6O7sdSTrHeDQypSiBSvHb3G9WpQaRA==",
+    "metal": null
+  },
+  {
+    "ts": "2026-10-20T13:55:37.700Z",
+    "type": "visit",
+    "detail": "__enc__kEE3onHHh5BTi5NyrJ3lJGq1YzlR9YVZmMMCZfekjpXO0a3moY/CnoYDUTCR5lVKrZFcYWKQ9bki3g==",
     "metal": null
   },
   {
@@ -804,6 +1038,12 @@
     "metal": null
   },
   {
+    "ts": "2026-10-20T13:55:33.633Z",
+    "type": "auth",
+    "detail": "__enc__6Qn9xKefs3raNGQI9KQNgKFmZlfvxTaWduN1SYxV/biNUqPV/N8KTEJlcVUPidsIW9N/QMTE5xxYVG0=",
+    "metal": null
+  },
+  {
     "ts": "2026-10-20T13:55:29.692Z",
     "type": "visit",
     "detail": "__enc__DQd17vK24o9edWwx55rYRrLBqJmyGOq1xFOEr9O7tB68nENgjB7mS+tcN1wB5xFtKezmHoxYDfzAyg==",
@@ -831,6 +1071,12 @@
     "ts": "2026-10-20T13:55:29.692Z",
     "type": "visit",
     "detail": "__enc__POgqQWb8MYyRJihekODQMJzysePJVyWnNrLPHV24iqQb/joV2pUrciFahEMuTVgrI+aF/kYa8mNkRQ==",
+    "metal": null
+  },
+  {
+    "ts": "2026-10-20T13:55:29.692Z",
+    "type": "visit",
+    "detail": "__enc__bvPxWewdeDUDV7VNtRpHD7jwEVbMB0Xgw6ocplAjtxkDD7ZYFpntYPMG90ikUUFCN2iJsga1O2m/vQ==",
     "metal": null
   },
   {
@@ -864,6 +1110,12 @@
     "metal": null
   },
   {
+    "ts": "2026-10-20T13:55:23.296Z",
+    "type": "auth",
+    "detail": "__enc__eeXaZBnYk6tOVExkStDtJvrfOwpheG/bZvRnIPDe1FACGKzN8mvx7axKAZ+P7a7kwPVT70JsQIY0u9g=",
+    "metal": null
+  },
+  {
     "ts": "2026-10-20T13:54:56.857Z",
     "type": "visit",
     "detail": "__enc__tNZEIyHpJZegCf2a1F7jkQxwUFWP0lqrzRidgzLwJeA/LWUTD0Nk99L6orEXkiyGsU2EIfASkXr40A==",
@@ -891,6 +1143,12 @@
     "ts": "2026-10-20T13:54:56.857Z",
     "type": "visit",
     "detail": "__enc__mDdJR/UxGvDwJdpcR7ALnyM/5X2Yy0baszphz9bmnxHoRF/cXNbF8BgtMYOE2hN4H2mLrqYI4zDkrw==",
+    "metal": null
+  },
+  {
+    "ts": "2026-10-20T13:54:56.857Z",
+    "type": "visit",
+    "detail": "__enc__aPvNhslEpezqLcy0xGq5DM/DNQypXpxSg49IybkADPHtF/ujp9I2Uk+l5Ex0gqVs9Vs5/WxdOhB1jA==",
     "metal": null
   },
   {
@@ -924,6 +1182,12 @@
     "metal": null
   },
   {
+    "ts": "2026-09-17T15:00:29.849Z",
+    "type": "auth",
+    "detail": "__enc__j5utrKq2w+i5IgzboG4rPf3Br4yxxL9jyk3N6h3cY+R0o0bcdLDUKj5bQIMFPvd3Bn1/tkCwRzxW6Q==",
+    "metal": null
+  },
+  {
     "ts": "2026-09-17T15:00:23.668Z",
     "type": "visit",
     "detail": "__enc__eyOuO2QK1XJc2yeM70tk55LJzw349VYcuhwgCSDMyQB6NxyL9/LfOeUVR3CVAi65ShPzXTl9qhfZPA==",
@@ -951,6 +1215,12 @@
     "ts": "2026-09-17T15:00:23.668Z",
     "type": "visit",
     "detail": "__enc__HZGUkYs8772cWfQ+VxXsdB7tZND7194bVMXhE5HHN7/3nS8yRb8Aaw+PWG7S7UonrYKR/b/VE9i/4g==",
+    "metal": null
+  },
+  {
+    "ts": "2026-09-17T15:00:23.668Z",
+    "type": "visit",
+    "detail": "__enc__icRfP8oIf7zvkOnl35xjhhtqwoQ71WIfT1iOkRPPTqXwMaAmXbrxp0udYVW8pj3htkHQrXHZ2Jf6Vw==",
     "metal": null
   },
   {
@@ -984,6 +1254,12 @@
     "metal": null
   },
   {
+    "ts": "2026-09-17T15:00:18.864Z",
+    "type": "auth",
+    "detail": "__enc__JkzWOgy2GqLcwJ6CkNpuGDcX9g+D9HVxe1XwJhOj0HQR1MjxEYjdw1cM+MO3eCmHqAkLTeCZB5C52UE=",
+    "metal": null
+  },
+  {
     "ts": "2026-09-17T15:00:14.916Z",
     "type": "visit",
     "detail": "__enc__V4Oa0aF6Ho7maglZA+I7UEXMg5nRQHY2BMdRESmhlzOepoVNwH4jryBML/AgOgBHMc2nL/dLefaPdA==",
@@ -1011,6 +1287,12 @@
     "ts": "2026-09-17T15:00:14.916Z",
     "type": "visit",
     "detail": "__enc__M3WiYA82aMVNrFwqViMJ7q8xca7YEiJu31AY/he3neiQ//Rb6zjXacfCrhRBGsVv9VW4ee4ACx1mFQ==",
+    "metal": null
+  },
+  {
+    "ts": "2026-09-17T15:00:14.916Z",
+    "type": "visit",
+    "detail": "__enc__s03U95E0YFgwZ2swzyKxSLCqtM4jnEifJSFrpGwuu0PwA8UpRRjMOSTME3SRg8mcUecjcmHfYHGNaw==",
     "metal": null
   },
   {
@@ -1050,6 +1332,12 @@
     "metal": null
   },
   {
+    "ts": "2026-09-17T15:00:09.059Z",
+    "type": "auth",
+    "detail": "__enc__DmUFxMt9dXRX9X4DOsbCXIU6MpKM5qlSUhdfCyvbV3WlYo10BsNEee96lSHgWsBwSr2GbIOK7yQTz6Y=",
+    "metal": null
+  },
+  {
     "ts": "2026-09-17T14:59:54.797Z",
     "type": "visit",
     "detail": "__enc__cwhLuiOKfdji5xeiSrwVHHeQHSfeXvrfVnQ08BstxvpAW2ANBiVF3fGeSCqBiYA4DlucajHXUVPOcA==",
@@ -1083,6 +1371,12 @@
     "ts": "2026-09-17T14:59:54.797Z",
     "type": "visit",
     "detail": "__enc__8MHk0aLIrNEstRSyWmhkIfm8mWQn0MhPP8fwBHQBqYw7FhvyPNeZJiNbfzLdRCmL7MoPQceqEMq2Nw==",
+    "metal": null
+  },
+  {
+    "ts": "2026-09-17T14:59:54.797Z",
+    "type": "visit",
+    "detail": "__enc__tQzN9EqC8VPTEZcOtYBjiqyBE6cjHs6c6pg8m5SQAIiPnbY9uTbdMV4RUMvNDUWCmRhkzDyxr5OdYA==",
     "metal": null
   },
   {
@@ -1122,6 +1416,12 @@
     "metal": null
   },
   {
+    "ts": "2026-08-17T06:16:02.098Z",
+    "type": "visit",
+    "detail": "__enc__myH829r09yUxHpk4O0ITbYTNensiEdh+enrAgRHc3pAt0uduUt/87c2BIXNY6qs4mHUcwpIbywT7/gI=",
+    "metal": null
+  },
+  {
     "ts": "2026-08-06T08:34:29.241Z",
     "type": "auth",
     "detail": "__enc__JetKXDJFGxY5npKqAe6T6heRD0MKcAUBL+RTOKX1PjxZ4Z+3qdeRdezIlI4k2MhmipkZbXdfheps6Gse",
@@ -1155,6 +1455,12 @@
     "ts": "2026-08-06T08:34:29.241Z",
     "type": "auth",
     "detail": "__enc__22HE2zN0B0tMeyVT71pjwFCZYIqEn8iaipbSmh2g7njUPZGOxXm497R9CMzy3QukSNXIrthUSCSZUTdW",
+    "metal": null
+  },
+  {
+    "ts": "2026-08-06T08:34:29.241Z",
+    "type": "auth",
+    "detail": "__enc__wvn/5eV8CR9QpN9JBLFY9Vl9ErbvI2zDKWDSEbxyJhH9w/sAaWb44qHDFzdxsAe+C+PCcJNKzwoh3L9K",
     "metal": null
   },
   {
@@ -1194,6 +1500,12 @@
     "metal": null
   },
   {
+    "ts": "2026-08-06T08:34:15.318Z",
+    "type": "visit",
+    "detail": "__enc__e2GJ18cOsUHF3qqpwRcPXyFiNG98r8/O54cc/5hrDPE9d2UY6ygCF2Ei9aAlXyI/d+1KSIO/vdNVvbA=",
+    "metal": null
+  },
+  {
     "ts": "2026-08-06T08:34:10.410Z",
     "type": "auth",
     "detail": "__enc__xErJQEc+Zx9uw7N2uOoFWcdH0vHPQ5B8k/OhvWmf3mSYDmvGkEa9X83xdbui/JJqJD0Z/VZ+1PBWXspo",
@@ -1227,6 +1539,12 @@
     "ts": "2026-08-06T08:34:10.410Z",
     "type": "auth",
     "detail": "__enc__wyfSy85JvylM35QsmNYthGEZfeVllCoyd7w9gKaA+kgGt+fDGcPU/IaKh6E/TI7aNSiby1QjXVsKLqrg",
+    "metal": null
+  },
+  {
+    "ts": "2026-08-06T08:34:10.410Z",
+    "type": "auth",
+    "detail": "__enc__gkPMrg7j2Y3/5p0AzX7FyiEl5c7M3hQLfd05m/T+g3HchxpO9APkrq4v4paxQCk58Cx/+TTdFHKalomR",
     "metal": null
   },
   {
@@ -1266,6 +1584,12 @@
     "metal": null
   },
   {
+    "ts": "2026-08-06T08:34:05.322Z",
+    "type": "visit",
+    "detail": "__enc__qF3MnvyWL1S+Uk5L9rQmhiViSBCfsUpfbYZl+pMcxr3RdwnS7HrAbCFj3COmJzGsEKib95BcmNTwtJs=",
+    "metal": null
+  },
+  {
     "ts": "2026-08-06T08:33:48.067Z",
     "type": "auth",
     "detail": "__enc__jtQlQqEsb3l/wVIHXjwteyBRQSnz8YTDi05eA8CPcSLOJu2sbDbZkHFIcLTEYF0To13q6Mwq9cJVn5Vd",
@@ -1302,6 +1626,12 @@
     "metal": null
   },
   {
+    "ts": "2026-08-06T08:33:48.067Z",
+    "type": "auth",
+    "detail": "__enc__U8xuS8SeU7sSLVDLa9dtlAzj+w/nBlMGvpn7Spk2Orj0ZpRlrdOgJI3OQZVJ7XGJSixQnW47NBlk0yhD",
+    "metal": null
+  },
+  {
     "ts": "2026-08-06T08:33:40.224Z",
     "type": "visit",
     "detail": "__enc__NIGzx2L69qnvEWDnM21WZJ43b5u4osysT/d+XKiF5OHddelHPFmhWHly0FGqUGNFFde/s/H7AbjilZo=",
@@ -1335,6 +1665,12 @@
     "ts": "2026-08-06T08:33:40.224Z",
     "type": "visit",
     "detail": "__enc__J97/pWmUIWX+CaeRK4CqRwzJjaWofc6Wj6+pRbs3pqHP0sB4toUq3QSdfywAhhe9odtS6yzWhtF1dTU=",
+    "metal": null
+  },
+  {
+    "ts": "2026-08-06T08:33:40.224Z",
+    "type": "visit",
+    "detail": "__enc__ki0M60a6bCmojmwELpSh3D5Qmqa+OO1M4i/+5JEx4+xe9KbOeFP2z/fiHfdG5LBx2jmwy53O59G9+pQ=",
     "metal": null
   },
   {
@@ -1380,6 +1716,12 @@
     "metal": null
   },
   {
+    "ts": "2026-08-06T08:33:37.555Z",
+    "type": "auth",
+    "detail": "__enc__5dRg1sLa9sBdefWVQDrnhoWDvWqv8UpY6P9T2eKPozVXn5NqJ7kYUGLosXo/nxfu6iRlyFbbpzRHr+DS",
+    "metal": null
+  },
+  {
     "ts": "2026-08-06T08:33:22.177Z",
     "type": "visit",
     "detail": "__enc__zdz3jsFLestrmbf9yX+f79Sy7OZHTc9N4fCh3gvWLB7tvcGFtCIO3qFwkxVLijmgvAaj8gOay0jdu64=",
@@ -1419,6 +1761,12 @@
     "ts": "2026-08-06T08:33:22.177Z",
     "type": "visit",
     "detail": "__enc__IAZp0uXjaMyOBZ4IHf2LnL0dDl8fIAgvHgrJQKMq97A3XiMxBRkUFPRHQyAzSPkBF2tms6DQyI5VKEI=",
+    "metal": null
+  },
+  {
+    "ts": "2026-08-06T08:33:22.177Z",
+    "type": "visit",
+    "detail": "__enc__a2DbHRH6maZhczSZtv+Mdxw6cql9Z9SOpV8yiwyDWixc2pNdGdGfT7ntxqIsw7YBLCEs3ZBcCFD96+c=",
     "metal": null
   },
   {
@@ -1464,6 +1812,12 @@
     "metal": null
   },
   {
+    "ts": "2026-08-01T18:40:54.345Z",
+    "type": "auth",
+    "detail": "__enc__YEe3nNCZj/I11q98ObUW+MBgAXuCMlS3akAHp1XbD1hyWdjJUC7xMjoT+zgcFee0T9LbqdfvLmCIRCt8",
+    "metal": null
+  },
+  {
     "ts": "2026-08-01T18:40:41.848Z",
     "type": "visit",
     "detail": "__enc__gq0J0091Cqf0uo7kzKuIubEFt590d1kHQSDPT63lFBQptrVJ9Tog57jFDNzP9wRFkTEhH8aNulFY9hA=",
@@ -1503,6 +1857,12 @@
     "ts": "2026-08-01T18:40:41.848Z",
     "type": "visit",
     "detail": "__enc__6ObuNL9FmjF1+c/OEtK0ugylVxIZ6nhsnkLfRW/pkN+sXmt1HqzN/er7XZ5SDYwRDCb6rUEqY8hkAwk=",
+    "metal": null
+  },
+  {
+    "ts": "2026-08-01T18:40:41.848Z",
+    "type": "visit",
+    "detail": "__enc__lACyWFxQUyA/MRMDUSqQLk2B9ZPEKRKPefSmgXbkBX5mYY97tL9kuLcytCTafMeg/N/tLw2DgHhvPes=",
     "metal": null
   },
   {
@@ -1554,6 +1914,12 @@
     "metal": null
   },
   {
+    "ts": "2026-08-01T18:40:26.400Z",
+    "type": "auth",
+    "detail": "__enc__y0/XovxjAArxyBn/e/fiiELgY08fU/UYuT1peciIHsra5xthCzWcl2uzbF8pLrFUvlJvxLnxV3bnxiTy",
+    "metal": null
+  },
+  {
     "ts": "2026-08-01T18:40:13.843Z",
     "type": "visit",
     "detail": "__enc__p4tklHnZKB7JCjv2EGnsacc9x0XZTL6V/4lhbUjq9zvYqnIjenwbZ84ImZ7u9Noez4zyYraPOLc/Di0=",
@@ -1599,6 +1965,12 @@
     "ts": "2026-08-01T18:40:13.843Z",
     "type": "visit",
     "detail": "__enc__fR8R9nc1mOaKpR4QrhvbCOpshOxZYT+MThlY1YhDosnCMW8TsLtsKeGHdWsJ36ObYPQ3174A1TzQHAE=",
+    "metal": null
+  },
+  {
+    "ts": "2026-08-01T18:40:13.843Z",
+    "type": "visit",
+    "detail": "__enc__GJyaqB8ifXk/taVuCSh+1mYt1ocjpFzpWdkxGIjvTKoSZmeroedZeHav28IvKaFtPyW4nVRe4D+tt/Q=",
     "metal": null
   },
   {
@@ -1764,6 +2136,12 @@
     "metal": null
   },
   {
+    "ts": "2026-07-14T20:07:33.690Z",
+    "type": "auth",
+    "detail": "__enc__USjdEIDarYFHUG5p23DF4z3NvRW0njOjY3qL5nhtmsycNCj9J+uSOMu4XBpciIqKGrRGDebBO0RGkMG8GQ==",
+    "metal": null
+  },
+  {
     "ts": "2026-07-14T20:07:18.144Z",
     "type": "visit",
     "detail": "__enc__DrG56Chm4hYKzymSD0sIYu5PSSOo8M+EKOufhuQhKz95WGlL7bO82FjXrmAJwzLKmOYE0iIbKMkcn93T",
@@ -1809,6 +2187,12 @@
     "ts": "2026-07-14T20:07:18.144Z",
     "type": "visit",
     "detail": "__enc__kACpiqtedHY7XaEqIukMiKynA3cOGOZhbxLHlCyC4PtRYOvHKw9GwRaD6Xqk8XRSuMRBwBKZ1LeyOE/y",
+    "metal": null
+  },
+  {
+    "ts": "2026-07-14T20:07:18.144Z",
+    "type": "visit",
+    "detail": "__enc__5sYX4TGSKYkNAdV5v24dP28M6hqSCnrQFBANHGCgwmxofdrIn3tZekzhGrdOzOEfNRBbattex9LMh/Va",
     "metal": null
   },
   {
@@ -1866,6 +2250,12 @@
     "metal": null
   },
   {
+    "ts": "2026-07-14T20:07:07.091Z",
+    "type": "auth",
+    "detail": "__enc__w/CckMqlo6mWoIkhWHvCRCGXcDBDQstjw7kSxAfeA912LhZvxtKDCUxt3IGV3yiUHHTX7RPb2ScMVwBD/Q==",
+    "metal": null
+  },
+  {
     "ts": "2026-07-14T20:07:03.295Z",
     "type": "visit",
     "detail": "__enc__pd8lY2tkNw0BNNsF4LQQ1nVDXbrnGoXx51vN+6QAdX0lZ0fnWV8Zl4XDkUp67P6nzcaEJAGnGQ55MoNc",
@@ -1917,6 +2307,12 @@
     "ts": "2026-07-14T20:07:03.295Z",
     "type": "visit",
     "detail": "__enc__F/BYPpMg0KhtVzUbDJZN7B8lyUxbRdoxXC+MKbzha1cZf7HZZpAW4eGZxQLZCEqsMsVHOQ40No54s9hH",
+    "metal": null
+  },
+  {
+    "ts": "2026-07-14T20:07:03.295Z",
+    "type": "visit",
+    "detail": "__enc__lzwuZjhmM4OGXtA/YXvPMXHdcWzJ6ustYlG3Vw2EKnQ8x6s4gchxZ86aasGXQrE+rC2E+FcpMODJxnUS",
     "metal": null
   },
   {
@@ -1980,6 +2376,12 @@
     "metal": null
   },
   {
+    "ts": "2026-07-14T18:14:05.093Z",
+    "type": "auth",
+    "detail": "__enc__2lKOrpV3FjEtPAE364mKkH3wMlvZieokb7bhXM8EiOZeRBAVID7LGrwqkb7XmtEujSSgUBDC7mB4vV3JKg==",
+    "metal": null
+  },
+  {
     "ts": "2026-07-14T18:13:51.788Z",
     "type": "visit",
     "detail": "__enc__B5TPree7S8Vv2IkABJQNJl24JZ4kqtkkfpRzyhG50B+TKTJQLcshYvRoGeDUUn4GAPy2u3Bdh6iZobD6",
@@ -2037,6 +2439,12 @@
     "ts": "2026-07-14T18:13:51.788Z",
     "type": "visit",
     "detail": "__enc__A2ebsLL7XCkvsfXOjk37S2f5pbcyQpKdqqbkOlvedmh2k9t/nwK9tmVawrWCGKxWTCpGxliVJ1P2qoqd",
+    "metal": null
+  },
+  {
+    "ts": "2026-07-14T18:13:51.788Z",
+    "type": "visit",
+    "detail": "__enc__4E4LFNjGU5zm2qUMMTcbdqJlX+rUTFl0CGgKdFrgtlsVNwufFbb3jmxwW1sWYDnz7YuiiXVaMAKQbOt5",
     "metal": null
   },
   {
@@ -2100,6 +2508,12 @@
     "metal": null
   },
   {
+    "ts": "2026-07-14T18:12:28.131Z",
+    "type": "auth",
+    "detail": "__enc__1fFcH3X/F0WUCdZdqP52FYBYRw/UpNAgqPyq4B540ggtp5H4u7n8MI7kWvVndW3Wp5stFzka4/U8xDJStA==",
+    "metal": null
+  },
+  {
     "ts": "2026-07-14T18:12:19.273Z",
     "type": "visit",
     "detail": "__enc__pnv2ecrfSVvaOgZe97/4AdoMIdUCUDEZbymqCvUZjoDjJN9d9LtHGI7yEWKsKNGuv91C0G8q23esPsWR",
@@ -2157,6 +2571,12 @@
     "ts": "2026-07-14T18:12:19.273Z",
     "type": "visit",
     "detail": "__enc__RIgdtZ/atbkajS8vKrZEbuLqRLPlk3Q5V1sFMqOYh1GmT/ToCCV2KLqXN+OUKFMzvb0fnMMc8IcSxt9o",
+    "metal": null
+  },
+  {
+    "ts": "2026-07-14T18:12:19.273Z",
+    "type": "visit",
+    "detail": "__enc__U6bflvZJKMnTgv7BpxumnLmcq2dyOhe1uFy0zQLZkHX3ppffxYXZBuxrwTgM2btAJdrn4076Ok4HCAE8",
     "metal": null
   },
   {
@@ -2220,6 +2640,12 @@
     "metal": null
   },
   {
+    "ts": "2026-07-14T18:12:09.624Z",
+    "type": "auth",
+    "detail": "__enc__UI/6xcemLxpsrlG6WoStBbJOuIIxCtkyMg57oi4D9cyEm0N2gqpqWFZGvKSrI+wVZ4PMzab6q1dvlphgfQ==",
+    "metal": null
+  },
+  {
     "ts": "2026-07-14T18:12:02.423Z",
     "type": "visit",
     "detail": "__enc__XQ5zLk5p3e8rbIMCFc0YOJCk+cDOHIsOkP///gQ3vqZyYl3DWE2N5OWshhrLJ9hbzor6apVeOO/pY7Wc",
@@ -2277,6 +2703,12 @@
     "ts": "2026-07-14T18:12:02.423Z",
     "type": "visit",
     "detail": "__enc__6R9RdkmtAVHnGptFtq2iF5TqIqJl/rLB05ApfUaDt8czcKazbHjG9KyQNvCQRwWwozR5R2NRnLFCxC3g",
+    "metal": null
+  },
+  {
+    "ts": "2026-07-14T18:12:02.423Z",
+    "type": "visit",
+    "detail": "__enc__LLeMyW9db5Eqwy2NU6otSk44B9V5hD/uJ0m27Is90iSn572iHnuW4agT8eNVVAy+aWbTk2ftTFfioHk6",
     "metal": null
   },
   {
@@ -2340,6 +2772,12 @@
     "metal": null
   },
   {
+    "ts": "2026-07-14T18:11:59.937Z",
+    "type": "auth",
+    "detail": "__enc__Es/mo0UOSnEzHR5/h42rmK0yuBd4K+B/apWIrsHzeYK7nA9IIfwwgGcZw9VCXpigRm2bsQiswR/KFUkgZQ==",
+    "metal": null
+  },
+  {
     "ts": "2026-07-14T18:11:54.577Z",
     "type": "visit",
     "detail": "__enc__vs5+9JcQp0z0CPOS5+6+Ryf+ekX7z6O7+mlxslSICNI+ACVJdq5z2dP4VSq1Vq7KQ6+zgpY0Lyktv7Om",
@@ -2397,6 +2835,12 @@
     "ts": "2026-07-14T18:11:54.577Z",
     "type": "visit",
     "detail": "__enc__fIUAIq71sJjNy7llYn/dmHcBuZXaWE/RaFJNNqMOzfszz09J0HEqhZ5rF4LN0VmAsbWfzPWM8OX0LuQJ",
+    "metal": null
+  },
+  {
+    "ts": "2026-07-14T18:11:54.577Z",
+    "type": "visit",
+    "detail": "__enc__oMgEisccIpv2tWmCdif4pkruEQ8KzlxjgVL37dLX1hoKglnox7ETUM307jkGZwP0hoKNZw0eGDNLIYgj",
     "metal": null
   },
   {
@@ -2466,6 +2910,12 @@
     "metal": null
   },
   {
+    "ts": "2026-07-14T18:11:46.465Z",
+    "type": "auth",
+    "detail": "__enc__dnG9XUpgsv/hcWYJEQCEEoPnlrdZwD1I7w8v9bREdNQZHOe8XdxXra6blQYhpebbdWSwVgxKCBGPCNkHew==",
+    "metal": null
+  },
+  {
     "ts": "2026-07-14T18:11:37.900Z",
     "type": "visit",
     "detail": "__enc__oB3ZON51sc8GA9IOWbqD2c8Zh6a5aleggSEiuVDVQIX0/IxirgfZxZxkQ2n/b77FCR2YY+W47RMBjlGN",
@@ -2532,6 +2982,12 @@
     "metal": null
   },
   {
+    "ts": "2026-07-14T18:11:37.900Z",
+    "type": "visit",
+    "detail": "__enc__e1u/94Vj5a9XeScfL/QiYxpj88epXxpyBknXew0IBzzaE2TmrtRigxtP8jWb0uIA99GrRLPW81cXnb3k",
+    "metal": null
+  },
+  {
     "ts": "2026-07-10T15:49:57.357Z",
     "type": "auth",
     "detail": "__enc__+Wfe0wX/3Mq9/8XXdze6sdbYVnAQ1g0HFHz9MQdguRYLCjFqOvpuXEN4n64Qn2sfa/pFUx6XNDhC3S0=",
@@ -2542,461 +2998,5 @@
     "type": "auth",
     "detail": "__enc__hYiwfUXhQ6unRWD1+1vG5k/BwO+pUBqYUTIEx93dyq8UXfZ+i1SiSxkbRqFzAdZ19O/AJakaQ4XC8c4=",
     "metal": null
-  },
-  {
-    "ts": "2026-07-10T15:49:57.357Z",
-    "type": "auth",
-    "detail": "__enc__GEES9xVy1Qt+cK8dlwThM7LMXILTzUxER043YMqlTc/tXYcUTkG2IQK/4yJDPwSEdhVFbZsXgCwEPfg=",
-    "metal": null
-  },
-  {
-    "ts": "2026-07-10T15:49:57.357Z",
-    "type": "auth",
-    "detail": "__enc__tVWQCVOVgPFh84C8mXQtFM6MEJhDUthRcQzJF9J/6l8e+nusghBq5L4xloGKiDH/ymWialasGs5atqY=",
-    "metal": null
-  },
-  {
-    "ts": "2026-07-10T15:49:57.357Z",
-    "type": "auth",
-    "detail": "__enc__kUSEx7QqC7Y0UeNIMdoOrCIbUq5sAL2QmvIF196xs1IpTETqHo4AdZGMsszufCq643pn+dkagtb5Fv0=",
-    "metal": null
-  },
-  {
-    "ts": "2026-07-10T15:49:57.357Z",
-    "type": "auth",
-    "detail": "__enc__s0BnU6PJwm9jwjCOblHXygpzzCeOQxY7EhfrGC4Em8WUTVGDqewOZwtgiGTc/Lo7y11zlHPnX25+3wo=",
-    "metal": null
-  },
-  {
-    "ts": "2026-07-10T15:49:57.357Z",
-    "type": "auth",
-    "detail": "__enc__D2n55LULcN4pNe5NqSKWFSFoikDyAMR6CrOajgEE+Hglu3rwZnUKPRdu/rhQm5PGNQEtllrllLWRo9E=",
-    "metal": null
-  },
-  {
-    "ts": "2026-07-10T15:49:57.357Z",
-    "type": "auth",
-    "detail": "__enc__E/Pl5yAxjvuf2SGHEkyNpas8k9AJrgok6glHrQHmrpuNzDyJRVR4j2Y+4QNYhv5qkQzdFV3Vp7UHwbE=",
-    "metal": null
-  },
-  {
-    "ts": "2026-07-10T15:49:57.357Z",
-    "type": "auth",
-    "detail": "__enc__kIi74717lO64bn6BKsHk2h1/MflyjO+MMLX1cDVVMfvJE3qkJtPHunfEZZPqREbwF8xPbHvuFWgNYeI=",
-    "metal": null
-  },
-  {
-    "ts": "2026-07-10T15:49:57.357Z",
-    "type": "auth",
-    "detail": "__enc__d8p08YfjLHwLXVpZmnhVoVsETNVzMSTUzYUh0OLNBw4Xdk6bYoQDnGGMEgL6lYKWX+5HeblWaeJ1FIY=",
-    "metal": null
-  },
-  {
-    "ts": "2026-07-10T15:49:57.357Z",
-    "type": "auth",
-    "detail": "__enc__CSa7rM9QQ8+haeuExrPdVFKF8ZmT0Q93mIFhII2zIZ2jBQYV5Rv01oqhSkfMxgL5op0IQtj20KTWJzs=",
-    "metal": null
-  },
-  {
-    "ts": "2026-07-10T15:49:57.357Z",
-    "type": "auth",
-    "detail": "__enc__NAKb8OIhirlJMN1qIde7J21Dliit/IXfI70ibc9Fi8ZJA2BLJLQOP8B03yoDClOK2OmBWfTJ9JRCHr4=",
-    "metal": null
-  },
-  {
-    "ts": "2026-07-10T15:49:28.847Z",
-    "type": "visit",
-    "detail": "__enc__hJHYU9pmrAdQGgJZzyOpE+0eR0vxer4A98TfvAWgVp4pfyJkeXB+g1DoN3LuoBmzaJ4j54d8jX7KUg==",
-    "metal": null
-  },
-  {
-    "ts": "2026-07-10T15:49:28.847Z",
-    "type": "visit",
-    "detail": "__enc__o8MxCWGDiBsKsKFGWAvpK50XV7mrT6JCW+/o/K1Hst/8gf5Fi1A6HWh78W/OlPikwJf/374P23ioOg==",
-    "metal": null
-  },
-  {
-    "ts": "2026-07-10T15:49:28.847Z",
-    "type": "visit",
-    "detail": "__enc__fUrGkS9GzHd8xsO8FuOkvVWHZplTz4tZ2hqCLfurBAim6TOc7Yb29Z3QrkJRG7Pb2Bp8IjtVyYIm0A==",
-    "metal": null
-  },
-  {
-    "ts": "2026-07-10T15:49:28.847Z",
-    "type": "visit",
-    "detail": "__enc__08P5JGtBwIsIeGAs/4uIvcPZrQSCqZrq9sQZIjL3CWNvToPRZ5XX8p7EHMZts0YFsVnaYLQC2Ak7WA==",
-    "metal": null
-  },
-  {
-    "ts": "2026-07-10T15:49:28.847Z",
-    "type": "visit",
-    "detail": "__enc__HRz0OTDaHJfZP2ne6ScSy/gRNCKfi+uvy56nID2mhkmlMqmBJqwrtGKEMOzqovhhrZrG45F11sFb+Q==",
-    "metal": null
-  },
-  {
-    "ts": "2026-07-10T15:49:28.847Z",
-    "type": "visit",
-    "detail": "__enc__ekLTcYa42Lm4U2FYSAcdJCjniE04HOp12CMY8WfchjbIxQ+L3ZF6Qq6d8VjwWZbXqV177YTrvKpyeQ==",
-    "metal": null
-  },
-  {
-    "ts": "2026-07-10T15:49:28.847Z",
-    "type": "visit",
-    "detail": "__enc__B0qAuBoZrZDJ+ZtPkBItnntC9NFgX7et3qDj1IfSozBrtePUiL7E8gUdE7iHFiwyFzQ/bgxM5PmY0w==",
-    "metal": null
-  },
-  {
-    "ts": "2026-07-10T15:49:28.847Z",
-    "type": "visit",
-    "detail": "__enc__2jamnhOFQZq2dfClNBzZfrXcKCdEu6pwLU8lUd0czylTFIJxM4yx7s4pI9PWfRvu/QawcXfPuQIkgw==",
-    "metal": null
-  },
-  {
-    "ts": "2026-07-10T15:49:28.847Z",
-    "type": "visit",
-    "detail": "__enc__NJcfDs+1f+U75lta3rIoFF1gcEugzAdwRpuyNaFvYge0YFj6VhqtTuU2sU64pTjynQ9Drs/itnrZ9Q==",
-    "metal": null
-  },
-  {
-    "ts": "2026-07-10T15:49:28.847Z",
-    "type": "visit",
-    "detail": "__enc__0j8kmbiInmk4K02N29AhkJmgquUjGjfFgzBAAuNWk1pVn95cfNkeoG1z3amxwz3UQOz85GdMPIHipg==",
-    "metal": null
-  },
-  {
-    "ts": "2026-07-10T15:49:28.847Z",
-    "type": "visit",
-    "detail": "__enc__fdM9mQ1JU3bcSGM2QSJyJOF241GoUfCPe4ZNXooPLQ4XYAwmHEA6i+o+2aerJJtpRHHg8aO42kpv3g==",
-    "metal": null
-  },
-  {
-    "ts": "2026-07-10T15:49:28.847Z",
-    "type": "visit",
-    "detail": "__enc__/A1Lk96yss1AaAVZ/Sj/UcPWdALXZs4B1WDN68au+X7t2JOxZ8Dp6djZZVObsaQoJqtbc8YEOLEyvw==",
-    "metal": null
-  },
-  {
-    "ts": "2026-07-07T07:42:04.003Z",
-    "type": "auth",
-    "detail": "__enc__xZHccthkzoxRbZM7OEzXNRM+SZv8w0EN0Sf+dH1uZiWRZSe6aHHn67tFApy8pgWiecTzquKDTfuUNZ22",
-    "metal": null
-  },
-  {
-    "ts": "2026-07-07T07:42:04.003Z",
-    "type": "auth",
-    "detail": "__enc__DDUIdCR64CA1Q1AkAuBfDzDyyuzLfdUHgnxjrxuJx4XkxBd+fQF7tfiHPXl9CSMMKsxqbaX3tK5VKZsN",
-    "metal": null
-  },
-  {
-    "ts": "2026-07-07T07:40:45.245Z",
-    "type": "visit",
-    "detail": "__enc__rH4eKKucG3gInFcV5je2Glhe7BGY6h/9SxeUJSS+L25jz6FBObDXkNbc8yoYyViHWud9ZfVPdeKcSJA=",
-    "metal": null
-  },
-  {
-    "ts": "2026-07-07T07:40:45.245Z",
-    "type": "visit",
-    "detail": "__enc__0uaOaRRjbH4h1YsFyiqH1F0Wg+nW96mBsAKttBb0gCBd49PH1J1XDh370iowp83kaYWle1sns5vanJ0=",
-    "metal": null
-  },
-  {
-    "ts": "2026-07-06T06:40:20.421Z",
-    "type": "auth",
-    "detail": "__enc__2fi8kdWOTS5m/ZFAHE0BitddhBpC0IoYJwN9B4uaMf6MZO7Yy663Aw1kj7RZmnLrk/kJRmyl9jinZjM=",
-    "metal": null
-  },
-  {
-    "ts": "2026-07-06T06:39:55.512Z",
-    "type": "visit",
-    "detail": "__enc__cCnpqj4NjQCgu4h0lJJYF4Pt2hhd5gYR5vQ0dxYqE3Pgz8mGfiluEkLSjFAqQcqH4dnWVY65YB+j9w==",
-    "metal": null
-  },
-  {
-    "ts": "2026-07-04T20:37:04.114Z",
-    "type": "auth",
-    "detail": "__enc__DQ0EIkU4ze5jWKy5X6NuC5pJX9vmzxZBbp+fb6cRj1J5oFwj9LhCbGAw/nxldwZilo7UmPQkFHX2IRHD",
-    "metal": null
-  },
-  {
-    "ts": "2026-07-04T20:37:00.831Z",
-    "type": "visit",
-    "detail": "__enc__hMvyxNiTwQKnUmhsbzqI0KwvM8RKin7R8QfpstzeulBQ1YGlwzgkHXY7D7gmLvsJZITYnzk1RoODMQ4=",
-    "metal": null
-  },
-  {
-    "ts": "2026-07-04T19:33:16.757Z",
-    "type": "auth",
-    "detail": "__enc__MOfouOFwniR0ozn/LECw5k9zHjmH8gV1BYUar9sAzo2OY52JfoPpkkz0mA6SoswfJEvOluXy0XO0o+z1",
-    "metal": null
-  },
-  {
-    "ts": "2026-07-04T19:33:05.742Z",
-    "type": "visit",
-    "detail": "__enc__YUS9jSdggMQFuP9nCo9dxlaJTQZ9lRfTGwmts8PLuDmEZhM1MEqx5BN160HJ2C/1TlfTo8zjXAPoxeM=",
-    "metal": null
-  },
-  {
-    "ts": "2026-07-04T19:33:01.219Z",
-    "type": "auth",
-    "detail": "__enc__lf2Jrl5MuzuKDLjOXSbepzj+8hESdXZRLv2re8B4rrQDZEeFMh13LWjdHKx76b300v2eXB9dNXE68Cot",
-    "metal": null
-  },
-  {
-    "ts": "2026-07-04T19:33:01.219Z",
-    "type": "auth",
-    "detail": "__enc__HFKaQmqMGEEUwAtrwcCERnfM56yWD4I2JL56R0QbBckzzkGg7S3hy/3a2r+c28lhdGSgSWUD7tM1DVtH",
-    "metal": null
-  },
-  {
-    "ts": "2026-07-04T19:32:52.379Z",
-    "type": "visit",
-    "detail": "__enc__7aNpCeHoKOjWvQd6oGeTR0lw3mBpqLRHHVaZZ0qU7aHIuS7jQYXiyYnY53GM6Cg5P9rsIWfd1Wsvd2I=",
-    "metal": null
-  },
-  {
-    "ts": "2026-07-04T19:32:52.379Z",
-    "type": "visit",
-    "detail": "__enc__uApUC3K3Z2yTgNw7emmDFZdm+CeAokLVmsI1JR263pSyA6FknTks5GKQ5lPutO2Vu1mvh5SEbRp3BsY=",
-    "metal": null
-  },
-  {
-    "ts": "2026-07-03T10:16:51.728Z",
-    "type": "visit",
-    "detail": "__enc__TeZScQHqpibGPxvrvC+9VPkAi+DIGeJHQdwZ3z55DVRu0VOaRZ++Gfb/qevR0cGVSMHLf6ux5vHj",
-    "metal": null
-  },
-  {
-    "ts": "2026-07-03T10:16:51.728Z",
-    "type": "visit",
-    "detail": "__enc__yk2TIPGrw5PGOlG0/VMyzUfIumPj+HbgF7YQqyyrPGDbb2WFY1JPAJrTfXH6qwehqwMuaaTIFlPo",
-    "metal": null
-  },
-  {
-    "ts": "2026-06-28T20:07:25.103Z",
-    "type": "auth",
-    "detail": "__enc__T3c1k7HSndBOvT8CVbrY9RHQXuP8nk/eA4I0nl1RoaoOkQoZXdzyuj7dzlFpXu/rFFlnDY4fS6UZNQ==",
-    "metal": null
-  },
-  {
-    "ts": "2026-06-28T20:07:21.672Z",
-    "type": "visit",
-    "detail": "__enc__Fc8ALLfqA62/5e8qvVGOYReHtwe1pvQyDkwfPpLQOyqT5oLkpz35n4izvfTXKPnawLdqpasOjdKd",
-    "metal": null
-  },
-  {
-    "ts": "2026-06-28T19:04:25.406Z",
-    "type": "auth",
-    "detail": "__enc__ORleOSmRLmGbuGmRyDbhar8MuhfUfms9SCO1hutKb3uA8SYVxSWPGiQNdRtm7A65OsuE1VhDB1eRaQ==",
-    "metal": null
-  },
-  {
-    "ts": "2026-06-28T19:04:23.109Z",
-    "type": "visit",
-    "detail": "__enc__/i6+ePZlePz0AVa0KbdQZz2rY9uknMHz5kBVB/gI2t+4Py0FkONsK4SNSUVlP13VAPClOb7o5X2K",
-    "metal": null
-  },
-  {
-    "ts": "2026-06-28T19:04:21.517Z",
-    "type": "visit",
-    "detail": "__enc__36uwJSbs5OaZOwCUttQhY6kxT+4J/sjI8ek8FgK0vkG72SeKUUdd/BGBS1nL+LV9J1xK4Th7xPRi",
-    "metal": null
-  },
-  {
-    "ts": "2026-06-28T19:04:09.337Z",
-    "type": "visit",
-    "detail": "__enc__z7NuSxr1pTv26FDef6iXfc6I2lxvXCQRVlS6kqIvsSt9NcdnaY1evJVnLvW91BNc1+986lkN3JjT",
-    "metal": null
-  },
-  {
-    "ts": "2026-06-28T19:04:04.215Z",
-    "type": "visit",
-    "detail": "__enc__3rrCUUZhz2v5fGB4QBiZziz8dnNDDfklpnHD4CsgrCF8g7v0n1ie4q108zU7VuKRZCQUQE7d1OIF",
-    "metal": null
-  },
-  {
-    "ts": "2026-06-28T19:03:55.228Z",
-    "type": "visit",
-    "detail": "__enc__WvD2U/dGDJXT9jh+fTW9Yoftn+/hRHbyFOhIGDM14ttdYAXRzvSEkidF89CZeJGP/d5AjyqAnb1I",
-    "metal": null
-  },
-  {
-    "ts": "2026-06-28T19:03:53.780Z",
-    "type": "visit",
-    "detail": "__enc__hUP3dnSNCIVxX5tPN/E4YoadcysYFlUlfHmjeuVW4mWHSeHD/F5RdAmPawFr/FafT1qt0bjDWifV",
-    "metal": null
-  },
-  {
-    "ts": "2026-06-28T19:03:28.897Z",
-    "type": "visit",
-    "detail": "__enc__DSsxTQn2nA9uUutVrk95dStq9UlVZInygLH6xqoZ4Byiv/EJEhF+a2gTrV6D5VQSIKIU7w8cN52P",
-    "metal": null
-  },
-  {
-    "ts": "2026-06-28T19:03:23.947Z",
-    "type": "auth",
-    "detail": "__enc__XUgz33kzwzPE+ufBIgJeuDQOzrwBgeuCiBy+p5jw7pEu88MFvLVBcU4V/J13LbzS5AS00kiecSvqRg==",
-    "metal": null
-  },
-  {
-    "ts": "2026-06-28T19:03:23.947Z",
-    "type": "auth",
-    "detail": "__enc__zQfUAlmsdbYHZs2E3O8qp2p7N2Tpa5oRIzOoH+Fl9tmw1agbSXAnwMobBYsUraW+Otj872NoZSNftw==",
-    "metal": null
-  },
-  {
-    "ts": "2026-06-28T19:03:11.910Z",
-    "type": "visit",
-    "detail": "__enc__ZsfTRwEu8OaqtWMDtzHpN5suz92CYAVsoJTnkphXn28poOa+7H2/hkGvF4J7WVatHQ034x8iM4cZ",
-    "metal": null
-  },
-  {
-    "ts": "2026-06-28T19:03:11.910Z",
-    "type": "visit",
-    "detail": "__enc__ojtbCE3bZaGfhy/61Ng3alISLwF5xqg5jjS81jIBhmXhf2UtVXGNlZ7QB0hD/QQDIdqdtkLXZ8EM",
-    "metal": null
-  },
-  {
-    "ts": "2026-06-28T19:03:07.912Z",
-    "type": "visit",
-    "detail": "__enc__MQS9wUBJL4xDjzVBqybse0xQ1s9aBM3XMQYrCgqHelm8nPrqtOaXUYkDMIvUFJx5TVYJpBvve5a4",
-    "metal": null
-  },
-  {
-    "ts": "2026-06-28T19:03:07.912Z",
-    "type": "visit",
-    "detail": "__enc__sRdXNQKyE/UKkIqAH7maM79nSH+cZ6aRGPF57svWll6HOdpfj1Gm+I+54GEaviG7J/saA7zFXAkw",
-    "metal": null
-  },
-  {
-    "ts": "2026-06-28T19:02:12.151Z",
-    "type": "visit",
-    "detail": "__enc__LkqU1Xm481q14RnArVAn/pnIrytjbQKvK+c7ePiuBx4+YPd7GsS9q/HNnZkcZ0tiU4e2ehyh52dK",
-    "metal": null
-  },
-  {
-    "ts": "2026-06-28T19:02:12.151Z",
-    "type": "visit",
-    "detail": "__enc__yJdD2yy6CuCixziAil4k9ow7kqiXipZ6lXAaW98m2g368TRkwvjaKqVXLoLenJptSj3va77IKLDh",
-    "metal": null
-  },
-  {
-    "ts": "2026-06-28T19:02:11.519Z",
-    "type": "visit",
-    "detail": "__enc__E1vn+qcKCVxFq85RAs2tgUeEuFBtDaOh7t8AtzNvxfJ5d4wXBXm+fADzm2SXmJvYmLQdfmKwz4q/",
-    "metal": null
-  },
-  {
-    "ts": "2026-06-28T19:02:11.519Z",
-    "type": "visit",
-    "detail": "__enc__YLZKNaj18g8m5LUL6apziAiDdJDkFDWV+F3hDdYjjT6qjrgnaDdee853Jb9kFWPR1a4lV9bTsahb",
-    "metal": null
-  },
-  {
-    "ts": "2026-06-25T19:21:59.336Z",
-    "type": "visit",
-    "detail": "__enc__W4/A8H5Za5KW7WSNjCSDAZzrNyc9DsiOpv3xxQD4AZYERGenH+6E78J+QdQ0j6Ro0xAAETlWTnCU",
-    "metal": null
-  },
-  {
-    "ts": "2026-06-25T19:21:59.336Z",
-    "type": "visit",
-    "detail": "__enc__D1oRhDCaTCwtaUTOTBVFiAHIw2a52BfRusBJKzZ0J2ASTMhJ79XsDaIlPDvs8G6OND3i1gldpJSF",
-    "metal": null
-  },
-  {
-    "ts": "2026-06-24T02:52:41.022Z",
-    "type": "visit",
-    "detail": "__enc__083jsHkm+wPspiwxRhqKjCS+1/U0WfZ/If1FvkP5biR4DVHVy0NIsxTlzIIJM5yYN8iA+UAkhxnF",
-    "metal": null
-  },
-  {
-    "ts": "2026-06-24T02:52:40.936Z",
-    "type": "visit",
-    "detail": "__enc__blylAGX6gApIt2WUjv3Srd9hoQntHYEZJwhywcauhdb65enQ0fM9s4BRAxDPU+AJgE9Dk9+lP7Az",
-    "metal": null
-  },
-  {
-    "ts": "2026-06-23T17:02:55.126Z",
-    "type": "edit",
-    "detail": "__enc__YqHidP0SvAUPO5Mpn2E6Fgh2fzj4MmAWiYQEZclvIvFKuoaXdzlDiKIf5JjeCJjrKOsp2kxb2jXMHfltjvk=",
-    "metal": "gold"
-  },
-  {
-    "ts": "2026-06-23T17:01:19.809Z",
-    "type": "auth",
-    "detail": "__enc__+Hnj+qbIKBLa92eZMnSAiSoMtCVk4WjosL7+riqpeiHsQDWndcvWnXXIp0Mb4X9bXAoTuUdsHdZqBQ==",
-    "metal": null
-  },
-  {
-    "ts": "2026-06-23T17:01:16.968Z",
-    "type": "visit",
-    "detail": "__enc__mMLLVbUS9T3GBuUm3RcfU/YYAtw51l2UyWFihW1V90uO1/6AM16SO1zqWa2EK4GY/KjSqyfqDNf2",
-    "metal": null
-  },
-  {
-    "ts": "2026-06-23T07:25:37.636Z",
-    "type": "auth",
-    "detail": "__enc__LuIAeDrYYDzJJs2UVhYXfiK5agZUCSbxMP1H9h6A5qElEyyBA1JELcHY2GwaQsksXHFrATjF110Mogs=",
-    "metal": null
-  },
-  {
-    "ts": "2026-06-23T07:25:27.916Z",
-    "type": "visit",
-    "detail": "__enc__d3VMYoOSn6xLjVNTEXHvAhood7hHm/t68nGBbHmrkY6AkOUfGdSpb0B9INwaflNgLkwpFwkm3Im40g==",
-    "metal": null
-  },
-  {
-    "ts": "2026-06-23T07:10:29.920Z",
-    "type": "edit",
-    "detail": "__enc__QqlfYA5C8UoiyS0HaNS2P4XZt9VY2MtgP7FGkTk/HxCsGhZbjlucZNh+2cr0ROhgwAfSHtZ22WaQ",
-    "metal": "gold"
-  },
-  {
-    "ts": "2026-06-23T07:10:29.920Z",
-    "type": "edit",
-    "detail": "__enc__NC1V3BSRZpDhmLjY+ZvV3hJLHxiHnIgSKJcY/56+oNUhZ0zdvBQnK3XyBnd3gsYyhVaVNzJ/HLsX",
-    "metal": "gold"
-  },
-  {
-    "ts": "2026-06-23T06:08:04.855Z",
-    "type": "edit",
-    "detail": "__enc__bPcWaQ+ASC4IXwy5RCaBJxiA1jH/V30UhPGEH9QeMIOujnftM+0zNnb01IHKnNt0dg6IiDVy/wcZNEkZ8yw=",
-    "metal": "gold"
-  },
-  {
-    "ts": "2026-06-23T06:08:04.855Z",
-    "type": "edit",
-    "detail": "__enc__Jh8sO9FsjmW4vKLLsBm2ipFAVNf+xVExI1ju6TvIcoQ0luQhJzCGdwuhRH6YeHUFvmKnX+BRmeUno5eqFWo=",
-    "metal": "gold"
-  },
-  {
-    "ts": "2026-06-23T06:06:10.021Z",
-    "type": "edit",
-    "detail": "__enc__K2t+dUykwU1pNJzbXeeJGzkrmoVJ56HfduOngFqBswgXIZ4zzyxqrH8lA1PNXvwfOuqaL1eL58scDapO0P8X9A+TjRk=",
-    "metal": "gold"
-  },
-  {
-    "ts": "2026-06-23T06:06:10.021Z",
-    "type": "edit",
-    "detail": "__enc__2AwSYMTWBFyPvwr5fYK1RrNgCd6FI1bYS9hQ1iUEwTqM9SFjm2djDSAzRY6tKTg7EYxJKqdl38VbqHBwWYUwkbFNhJw=",
-    "metal": "gold"
-  },
-  {
-    "ts": "2026-06-23T06:04:44.907Z",
-    "type": "edit",
-    "detail": "__enc__yIuI7xBR0YmeM3K0f5u0CEVUBkuam2eCMW9MarDwx0iho7rnLwcEehNnT7k23LcqW3ZcEllrWg/q6AedVT88bvA3p4o6WTE8nw==",
-    "metal": "gold"
-  },
-  {
-    "ts": "2026-06-23T06:04:44.907Z",
-    "type": "edit",
-    "detail": "__enc__RnvMILMv9jChxXTXT1ayxaKOQjc9fZi+sfV+oj85Se56sMTweoaTMFsmqCepMtDlL6qkM4dzeYNKlftCBC0f6c0E60CtZE8ecQ==",
-    "metal": "gold"
-  },
-  {
-    "ts": "2026-06-23T06:00:21.749Z",
-    "type": "edit",
-    "detail": "__enc__jidRYbUOke9E14Nn5fXtuchpo9gw4viqVLcGZgu4ikPnEpVPtsTByQ3/IuoMWZ621w9qebeHsyw3AM5RaJEvKw==",
-    "metal": "gold"
   }
 ]
